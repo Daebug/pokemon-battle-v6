@@ -1,0 +1,432 @@
+@import "tailwindcss";
+
+:root {
+  /* Cyberpunk theme colors */
+  --color-primary: #ff2a6d;
+  --color-secondary: #05d9e8;
+  --color-tertiary: #005678;
+  --color-dark: #1a1a2e;
+  --color-light: #d1f7ff;
+  --color-accent: #01ffc3;
+  --color-warning: #ffbd69;
+
+  /* Font settings */
+  --font-main: "Press Start 2P", system-ui, sans-serif;
+  --font-secondary: "Electrolize", sans-serif;
+}
+
+/* Custom base styles */
+body {
+  font-family: var(--font-secondary);
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-main);
+  color: var(--color-primary);
+  margin: 0.5em 0;
+}
+
+/* Custom utility classes */
+.cyberpunk-border {
+  border: 2px solid var(--color-secondary);
+  box-shadow: 0 0 10px var(--color-secondary);
+}
+
+.cyberpunk-glow {
+  text-shadow: 0 0 5px var(--color-secondary);
+}
+
+.pixel-btn {
+  background-color: var(--color-tertiary);
+  color: var(--color-light);
+  border: 2px solid var(--color-secondary);
+  padding: 0.5rem 1rem;
+  font-family: var(--font-main);
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pixel-btn:hover {
+  background-color: var(--color-secondary);
+  color: var(--color-dark);
+  box-shadow: 0 0 15px var(--color-secondary);
+}
+
+/* Game specific styles */
+.pokemon-card {
+  background-color: rgba(26, 26, 46, 0.8);
+  border: 2px solid var(--color-secondary);
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pokemon-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px var(--color-secondary);
+}
+
+/* Type colors for Pokemon */
+.type-normal {
+  background-color: #a8a878;
+}
+.type-fire {
+  background-color: #f08030;
+}
+.type-water {
+  background-color: #6890f0;
+}
+.type-electric {
+  background-color: #f8d030;
+}
+.type-grass {
+  background-color: #78c850;
+}
+.type-ice {
+  background-color: #98d8d8;
+}
+.type-fighting {
+  background-color: #c03028;
+}
+.type-poison {
+  background-color: #a040a0;
+}
+.type-ground {
+  background-color: #e0c068;
+}
+.type-flying {
+  background-color: #a890f0;
+}
+.type-psychic {
+  background-color: #f85888;
+}
+.type-bug {
+  background-color: #a8b820;
+}
+.type-rock {
+  background-color: #b8a038;
+}
+.type-ghost {
+  background-color: #705898;
+}
+.type-dragon {
+  background-color: #7038f8;
+}
+.type-dark {
+  background-color: #705848;
+}
+.type-steel {
+  background-color: #b8b8d0;
+}
+.type-fairy {
+  background-color: #ee99ac;
+}
+
+/* Animations */
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-5px, 5px);
+  }
+  40% {
+    transform: translate(-5px, -5px);
+  }
+  60% {
+    transform: translate(5px, 5px);
+  }
+  80% {
+    transform: translate(5px, -5px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+.glitch-effect {
+  animation: glitch 0.5s infinite;
+}
+
+@keyframes pulsate {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.pulsate {
+  animation: pulsate 2s infinite;
+}
+
+/* Layout utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.grid {
+  display: grid;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.m-4 {
+  margin: 1rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Header and navigation styles */
+.header {
+  background-color: var(--color-dark);
+  border-bottom: 2px solid var(--color-secondary);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-link {
+  color: var(--color-light);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-secondary);
+}
+
+@media (max-width: 768px) {
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-dark);
+    border-bottom: 2px solid var(--color-secondary);
+    padding: 1rem;
+  }
+
+  .main-nav.active {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+  }
+}
+
+/* Battle arena styles */
+.battle-arena {
+  background-image: linear-gradient(to bottom, #000428, #004e92);
+  border: 3px solid var(--color-primary);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  margin: 2rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.battle-arena::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-secondary),
+    transparent
+  );
+  animation: pulsate 2s infinite;
+}
+
+/* Health bar styles */
+.health-bar {
+  height: 20px;
+  width: 100%;
+  background-color: #333;
+  border: 2px solid var(--color-secondary);
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.health-bar-fill {
+  height: 100%;
+  background: linear-gradient(to right, #ff0000, #ff6600);
+  transition: width 0.5s ease;
+}
+
+.health-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-weight: bold;
+  font-size: 0.8rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+/* Team styles */
+.team-pokemon {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 0.5rem;
+  transition: transform 0.2s ease;
+}
+
+.team-pokemon:hover {
+  transform: scale(1.05);
+}
+
+.team-pokemon-active {
+  border: 2px solid var(--color-accent);
+  box-shadow: 0 0 10px var(--color-accent);
+}
+
+/* Move button styles */
+.move-button {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--color-secondary);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: var(--color-light);
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: capitalize;
+}
+
+.move-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px var(--color-secondary);
+}
+
+/* Log styles */
+.battle-log {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 2px solid var(--color-tertiary);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.log-entry {
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.log-player {
+  color: var(--color-secondary);
+}
+
+.log-opponent {
+  color: var(--color-primary);
+}
+
+.effective {
+  color: var(--color-accent);
+}
+
+.not-effective {
+  color: var(--color-warning);
+}

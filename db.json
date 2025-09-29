@@ -1,0 +1,237 @@
+{
+  "favorites": [
+    {
+      "id": 4,
+      "name": "charmander",
+      "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "types": [
+        {
+          "slot": 1,
+          "type": {
+            "name": "fire",
+            "url": "https://pokeapi.co/api/v2/type/10/"
+          }
+        }
+      ],
+      "addedAt": "2025-04-23T05:53:44.072Z"
+    }
+  ],
+  "teams": [
+    {
+      "name": "124",
+      "description": "",
+      "pokemon": [
+        {
+          "id": 512,
+          "name": "simisage",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/512.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "grass",
+                "url": "https://pokeapi.co/api/v2/type/12/"
+              }
+            }
+          ]
+        },
+        {
+          "id": 10226,
+          "name": "urshifu-single-strike-gmax",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10226.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "fighting",
+                "url": "https://pokeapi.co/api/v2/type/2/"
+              }
+            },
+            {
+              "slot": 2,
+              "type": {
+                "name": "dark",
+                "url": "https://pokeapi.co/api/v2/type/17/"
+              }
+            }
+          ]
+        },
+        {
+          "id": 10228,
+          "name": "toxtricity-low-key-gmax",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10228.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "electric",
+                "url": "https://pokeapi.co/api/v2/type/13/"
+              }
+            },
+            {
+              "slot": 2,
+              "type": {
+                "name": "poison",
+                "url": "https://pokeapi.co/api/v2/type/4/"
+              }
+            }
+          ]
+        },
+        {
+          "id": 10229,
+          "name": "growlithe-hisui",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "fire",
+                "url": "https://pokeapi.co/api/v2/type/10/"
+              }
+            },
+            {
+              "slot": 2,
+              "type": {
+                "name": "rock",
+                "url": "https://pokeapi.co/api/v2/type/6/"
+              }
+            }
+          ]
+        },
+        {
+          "id": 700,
+          "name": "sylveon",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/700.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "fairy",
+                "url": "https://pokeapi.co/api/v2/type/18/"
+              }
+            }
+          ]
+        },
+        {
+          "id": 789,
+          "name": "cosmog",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/789.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "psychic",
+                "url": "https://pokeapi.co/api/v2/type/14/"
+              }
+            }
+          ]
+        }
+      ],
+      "updatedAt": "2025-04-22T15:37:58.946Z",
+      "id": "07f8"
+    },
+    {
+      "id": "dd0d",
+      "name": "123",
+      "description": "",
+      "pokemon": [
+        {
+          "id": 129,
+          "name": "magikarp",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/129.png",
+          "types": [
+            {
+              "slot": 1,
+              "type": {
+                "name": "water",
+                "url": "https://pokeapi.co/api/v2/type/11/"
+              }
+            }
+          ]
+        }
+      ],
+      "createdAt": "2025-04-23T05:05:44.092Z"
+    }
+  ],
+  "battles": [
+    {
+      "id": "battle-1745387684607-323",
+      "playerTeam": [
+        {
+          "id": 512,
+          "name": "simisage",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/512.png"
+        },
+        {
+          "id": 10226,
+          "name": "urshifu-single-strike-gmax",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10226.png"
+        },
+        {
+          "id": 10228,
+          "name": "toxtricity-low-key-gmax",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10228.png"
+        },
+        {
+          "id": 10229,
+          "name": "growlithe-hisui",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/10229.png"
+        },
+        {
+          "id": 700,
+          "name": "sylveon",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/700.png"
+        },
+        {
+          "id": 789,
+          "name": "cosmog",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/789.png"
+        }
+      ],
+      "aiTeam": [
+        {
+          "id": 15,
+          "name": "beedrill",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/15.png"
+        },
+        {
+          "id": 12,
+          "name": "butterfree",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/12.png"
+        },
+        {
+          "id": 19,
+          "name": "rattata",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/19.png"
+        }
+      ],
+      "result": null,
+      "difficulty": "medium",
+      "teamSize": 6,
+      "date": "2025-04-23T05:54:44.607Z",
+      "timestamp": "2025-04-23T05:54:44.607Z"
+    },
+    {
+      "id": "battle-1745387873673-463",
+      "playerTeam": [
+        {
+          "id": 1,
+          "name": "bulbasaur",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+        }
+      ],
+      "aiTeam": [
+        {
+          "id": 1,
+          "name": "bulbasaur",
+          "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"
+        }
+      ],
+      "result": null,
+      "difficulty": "medium",
+      "teamSize": 1,
+      "date": "2025-04-23T05:57:53.673Z",
+      "timestamp": "2025-04-23T05:57:53.673Z"
+    }
+  ]
+}
